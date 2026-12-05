@@ -1,7 +1,7 @@
 # tested with Python 3.13 (Anaconda)
 numpy==2.3.4
 pandas==2.2.3
-pyarrow==19.0.0
+pyarrow>=20.0.0  # 19 cannot read Parquet written by newer pyarrow (size statistics)
 scipy==1.16.3
 scikit-learn==1.6.1
 matplotlib==3.10.0
